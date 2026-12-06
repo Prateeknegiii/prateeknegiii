@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Prateek
 
-<!--
-**Prateeknegiii/prateeknegiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at K.R Mangalam University, learning Linux, Bash, Git and APIs, and aiming for a career in cybersecurity (bug hunting and pentesting).
 
-Here are some ideas to get you started:
+## Skills
+| Area | Skills |
+|------|--------|
+| Operating systems | Linux, Bash scripting |
+| Tools | Git, GitHub, curl, jq |
+| Web | HTML, Markdown, REST APIs |
+| Learning | Cybersecurity, pentesting basics |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [DeveloperPortfolio](https://github.com/prateeknegiii/DeveloperPortfolio): Linux docs, Bash scripts and API analysis
+- Website: https://prateeknegiii.github.io/DeveloperPortfolio
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/prateek-negi-911001430)
